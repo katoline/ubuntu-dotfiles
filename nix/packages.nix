@@ -9,6 +9,17 @@
     gh
     vim # gitconfigの diff.tool = vimdiff に必要
 
+    # エディタ（Neovim + LazyVim）。設定は katoline/ghostty-neovim-settings の
+    # nvim/setup.sh が ~/.config/nvim へリンクする（LazyVim 本体は starter を clone）。
+    # 以下は LazyVim が使う外部コマンド：ripgrep / fd はファイル検索・grep、
+    # tree-sitter は nvim-treesitter のパーサーのビルド、wl-clipboard は
+    # Wayland でのクリップボード連携（clipboard=unnamedplus）
+    neovim
+    ripgrep
+    fd
+    tree-sitter
+    wl-clipboard
+
     # JavaScript / Node.js
     nodejs_26
     pnpm
