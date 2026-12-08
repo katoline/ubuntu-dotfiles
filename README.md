@@ -28,7 +28,7 @@ dotfiles/
 ├── bootstrap.sh           # 新しいUbuntuマシンの1コマンドセットアップ
 ├── nix/
 │   ├── README.md          # Nix運用の詳細ドキュメント
-│   ├── packages.nix       # CLIツール（git・gh・vim・Node.js等。Nixで管理）
+│   ├── packages.nix       # CLIツール（git・gh・vim・Neovim・Node.js等。Nixで管理）
 │   ├── home.nix           # home-manager設定（zsh・gitconfig・OpenCode/Codex・VSCode/Cursorのリンク、VSCode IME用起動ラッパー、拡張機能、direnv、.claude/、claude-notify依存、ghエイリアス、GNOME Terminal見た目、既定ブラウザ、作業ディレクトリ作成（`.claude/dev-roots` から導出））
 │   ├── keyboard.nix       # GNOMEのキーボード設定（JIS配列・IME切り替え・キーリピート delay=180ms / interval=20ms・TUI向け embed-preedit-text=false）
 │   └── desktop.nix        # GNOMEデスクトップ設定（テーマ・電源・キーバインド・Dock・ウィンドウボタン左上。VSCode側は vscode/）
